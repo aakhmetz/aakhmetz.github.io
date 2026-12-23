@@ -1,0 +1,96 @@
+---
+layout: single
+permalink: /
+classes: home
+author_profile: false
+redirect_from:
+  - /about/
+  - /about.html
+---
+{% comment %}
+Home page of the group. Texts of the top banner come from _config.yml (title,
+group_affiliation, group_tagline), the team strip from _data/members.yml
+(current members), the news from _data/news.yml.
+The banner shows the first photo of _data/group_photos.yml when there is one,
+otherwise the College building.
+{% endcomment %}
+{% assign hero = "/images/banner-ntu-cph.jpg" %}
+{% assign gp = site.data.group_photos | first %}
+{% if gp and gp.file and gp.file != "" %}{% assign hero = "/images/group/" | append: gp.file %}{% endif %}
+
+<section class="home-hero" style="background-image: linear-gradient(120deg, rgba(13, 71, 161, 0.92) 0%, rgba(21, 101, 192, 0.78) 45%, rgba(21, 101, 192, 0.35) 100%), url('{{ hero }}');">
+  <p class="home-hero__kicker">{{ site.group_affiliation }}</p>
+  <h1 class="home-hero__title">{{ site.title }}</h1>
+  <p class="home-hero__lead">{{ site.group_tagline }}</p>
+  <p class="home-hero__actions">
+    <a class="home-btn home-btn--light" href="/my-group/">Meet the team</a>
+    <a class="home-btn home-btn--outline" href="/research-interests/">Our research</a>
+  </p>
+</section>
+
+<section class="home-section">
+  <h2 class="people-heading">Our team</h2>
+  <p class="people-note">Students, research staff and visitors from the Global Health Program, the Institute of Epidemiology and Preventive Medicine, the Institute of Health Data Analytics and Statistics and the Department of Public Health.</p>
+  <div class="home-team">
+    {% for m in site.data.members.current %}
+    {% if m.photo and m.photo != "" %}{% assign photo = "/images/" | append: m.photo %}{% else %}{% assign photo = "/images/member-placeholder.svg" %}{% endif %}
+    <a class="home-team__person" href="/my-group/">
+      <img src="{{ photo }}" alt="" loading="lazy">
+      <span class="home-team__name">{{ m.name }}</span>
+      <span class="home-team__role">{{ m.role | split: "," | first }}</span>
+    </a>
+    {% endfor %}
+  </div>
+  <p class="home-more"><a href="/my-group/">Everyone in the group, friends of the lab and alumni &rarr;</a></p>
+</section>
+
+<section class="home-section">
+  <h2 class="people-heading">What we work on</h2>
+  <div class="home-cards">
+    <a class="home-card" href="/research-interests/#real-time-outbreak-analytics-and-forecasting">
+      <img src="/images/research/taiwan-covid-wave-2021.jpg" alt="" loading="lazy">
+      <span class="home-card__title">Real-time outbreak analytics</span>
+      <span class="home-card__text">Weekly assessments and forecasts for Taiwan CDC while an epidemic develops.</span>
+    </a>
+    <a class="home-card" href="/research-interests/#transmission-dynamics-and-epidemiological-time-intervals">
+      <img src="/images/research/pertussis-korea-2024-rt.jpg" alt="" loading="lazy">
+      <span class="home-card__title">Transmission dynamics</span>
+      <span class="home-card__text">Reproduction numbers, incubation periods, serial intervals and generation times.</span>
+    </a>
+    <a class="home-card" href="/research-interests/#emerging-and-re-emerging-infections">
+      <img src="/images/research/sudan-virus-uganda-2022-rt.jpg" alt="" loading="lazy">
+      <span class="home-card__title">Emerging infections</span>
+      <span class="home-card__text">Mpox, filoviruses and other outbreaks where data are scarce and decisions urgent.</span>
+    </a>
+    <a class="home-card" href="/research-interests/#beyond-infectious-diseases">
+      <img src="/images/research/us-excess-mortality-2020.jpg" alt="" loading="lazy">
+      <span class="home-card__title">Beyond infectious diseases</span>
+      <span class="home-card__text">Excess mortality, cancer treatment and chronic disease with the same toolkit.</span>
+    </a>
+  </div>
+</section>
+
+<section class="home-section">
+  <h2 class="people-heading">News</h2>
+  <ul class="home-news">
+    {% for n in site.data.news %}
+    <li><span class="home-news__date">{{ n.date | append: "-01" | date: "%b %Y" }}</span><span class="home-news__text">{{ n.text | markdownify | remove: "<p>" | remove: "</p>" }}</span></li>
+    {% endfor %}
+  </ul>
+</section>
+
+<section class="home-section home-join">
+  <div class="home-join__box">
+    <h3>Join us</h3>
+    <p>We welcome NTU students who want to learn how outbreaks are analyzed with quantitative methods. During the semester the group meets every Thursday at 12:30 in Room 545 of the College of Public Health; visitors are welcome, please email ahead.</p>
+    <p><a class="home-btn" href="/opportunities/">How to join</a></p>
+  </div>
+  <div class="home-join__box">
+    <h3>Contact</h3>
+    <p><a href="/pi/">吳亞克 Andrei R. Akhmetzhanov</a>, principal investigator<br>
+    akhmetzhanov [at] ntu.edu.tw &middot; +886-2-3366-8037<br>
+    Room 537, 17 Xu-Zhou Rd, Zhongzheng Dist, Taipei 10055, Taiwan</p>
+  </div>
+</section>
+
+<p class="photo-credit">Banner photo: NTU College of Public Health, by the Office of the President, ROC (Taiwan), <a href="https://commons.wikimedia.org/wiki/File:2025.02.21_NTU_College_of_Public_Health.jpg">CC BY 2.0</a>, via Wikimedia Commons.</p>

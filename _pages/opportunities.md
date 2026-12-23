@@ -1,8 +1,8 @@
 ---
 layout: single
-title: "Opportunities"
+title: "Join us"
 permalink: /opportunities/
-author_profile: true
+author_profile: false
 ---
 
 We welcome NTU students who want to learn how infectious disease outbreaks are analyzed with quantitative methods. Everyone in the group works on real outbreak data from the start, usually on questions that come directly from public health agencies. Group meetings are in English, and members come from the Global Health Program, the Institute of Epidemiology and Preventive Medicine, the Institute of Health Data Analytics and Statistics and the Department of Public Health.

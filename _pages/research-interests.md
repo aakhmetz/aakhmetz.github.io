@@ -3,7 +3,7 @@ layout: single
 title: "Research"
 classes: research
 permalink: /research-interests/
-author_profile: true
+author_profile: false
 ---
 
 We use mathematical and statistical models to understand infectious disease outbreaks while they are still unfolding, so that public health agencies can act on timely evidence. Much of this work is done with the Epidemic Intelligence Center of [Taiwan Centers for Disease Control](https://www.cdc.gov.tw/En) (Taiwan CDC) and with long-standing collaborators in Japan, South Korea, the United Kingdom and Canada. A second line of work applies the same statistical toolkit to non-communicable diseases.

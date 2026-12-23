@@ -17,6 +17,9 @@
 #   favorite_quote  the quote without quotation marks
 #   quote_source    optional attribution for the quote
 #
+# Optional link:
+#   link            page that the name links to (used for the PI: "/pi/")
+#
 # Optional contact, shown only with the member's consent:
 #   email           shown as an envelope icon under the name (card and popup)
 #
@@ -31,6 +34,7 @@ current:
     role: "Principal Investigator"
     details: "Associate Professor"
     photo: "profile.jpg"
+    link: "/pi/"
   - name: "Bianca de Padua"
     role: "Research Assistant"
     details: "Full-time since 2023 · MSc in Global Health, NTU, 2025"

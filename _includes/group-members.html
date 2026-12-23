@@ -15,7 +15,7 @@ once at the end of the page to activate the popups.
 {% if m.photo and m.photo != "" %}{% assign photo = "/images/" | append: m.photo %}{% else %}{% assign photo = "/images/member-placeholder.svg" %}{% endif %}
   <div class="person{% if has_popup %} person--clickable{% endif %}"{% if has_popup %} data-member="member-{{ include.group }}-{{ forloop.index }}" role="button" tabindex="0" aria-haspopup="dialog" title="More about {{ m.name }}"{% endif %}>
     <img src="{{ photo }}" alt="{{ m.name }}" class="person__avatar" loading="lazy">
-    <p class="person__name">{% if m.chinese_name %}<span class="person__cjk">{{ m.chinese_name }}</span> {% endif %}<span class="person__en">{{ m.name }}</span>{% if m.email and m.email != "" %}{% include icon-mail.html email=m.email name=m.name %}{% endif %}</p>
+    <p class="person__name">{% if m.link %}<a class="person__link" href="{{ m.link }}">{% endif %}{% if m.chinese_name %}<span class="person__cjk">{{ m.chinese_name }}</span> {% endif %}<span class="person__en">{{ m.name }}</span>{% if m.link %}</a>{% endif %}{% if m.email and m.email != "" %}{% include icon-mail.html email=m.email name=m.name %}{% endif %}</p>
     <p class="person__role">{{ m.role }}</p>
     {% if m.details and m.details != "" %}<p class="person__details">{{ m.details }}</p>{% endif %}
   </div>

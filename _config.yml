@@ -9,10 +9,12 @@
 # Basic Site Settings
 locale                   : "en-US"
 site_theme               : "default" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
-title                    : "吳亞克 Andrei R. Akhmetzhanov"
+title                    : "Infectious Disease Modeling Group"   # group name shown in the menu bar, on the home page and in browser tabs
+group_affiliation        : "College of Public Health, National Taiwan University"
+group_tagline            : "We analyze infectious disease outbreaks while they unfold, estimate how pathogens spread, and turn the results into evidence that public health agencies can use."
 title_separator          : "-"
 name                     : &name "吳亞克 Andrei R. Akhmetzhanov"
-description              : &description "Associate Professor, Global Health Program, National Taiwan University"
+description              : &description "Infectious disease modeling group at the College of Public Health, National Taiwan University"
 url                      : https://aakhmetz.github.io
 baseurl                  : ""
 repository               : "aakhmetz/aakhmetz.github.io"

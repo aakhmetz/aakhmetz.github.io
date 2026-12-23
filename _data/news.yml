@@ -1,0 +1,20 @@
+# News shown on the home page, newest first. One entry per item:
+#   - date: "2026-10"      # year-month
+#     text: "Markdown text, links allowed"
+
+- date: "2026-10"
+  text: "Two new papers: the transmission potential of Andes virus in *The Lancet Microbe* ([doi](https://doi.org/10.1016/j.lanmic.2026.101549)) and Bianca de Padua's first-author study of the 2007 Bundibugyo virus outbreak in Uganda in *Emerging Infectious Diseases* ([doi](https://doi.org/10.3201/eid3210.261175))."
+- date: "2026-05"
+  text: "Serial interval and intervention efficiency in the 2024 pertussis outbreak in South Korea, published in *Emerging Infectious Diseases* ([doi](https://doi.org/10.3201/eid3205.251304))."
+- date: "2026-02"
+  text: "The first documented outbreak of bongkrekic acid food poisoning in Taiwan, published in the *Journal of Infection and Public Health* ([doi](https://doi.org/10.1016/j.jiph.2025.103056))."
+- date: "2026-01"
+  text: "Poster on the incubation period and generation time of Omicron versus ancestral SARS-CoV-2 variants in Taiwan at the 36th Annual Meeting of the Japanese Epidemiological Association."
+- date: "2025-11"
+  text: "Meta-analysis of the incubation period of Omicron subvariants, compared with the estimate from Taiwan, published in *Influenza and Other Respiratory Viruses* ([doi](https://doi.org/10.1111/irv.70171))."
+- date: "2025-08"
+  text: "Promoted to Associate Professor at National Taiwan University."
+- date: "2025-02"
+  text: "Bianca de Padua's first-author analysis of the 2022 Sudan virus disease outbreak in Uganda published in *The Lancet Global Health* ([doi](https://doi.org/10.1016/S2214-109X(24)00555-2))."
+- date: "2024-02"
+  text: "Poster presented at the 34th Annual Meeting of the Japanese Epidemiological Association, Otsu City, Japan."
